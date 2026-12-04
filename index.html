@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>هوای شهر من</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">پیش‌بینی هوا</p>
+        <h1>هوای شهر من</h1>
+      </div>
+      <button id="unitButton" class="unit-button" type="button" dir="ltr" aria-label="تغییر واحد دما">°C / °F</button>
+    </header>
+
+    <form id="searchForm" class="search-form">
+      <input id="cityInput" type="search" placeholder="نام شهر را وارد کنید..." autocomplete="off" aria-label="نام شهر">
+      <button id="searchButton" type="submit">جستجو</button>
+    </form>
+
+    <section id="recentCities" class="recent-cities" aria-label="شهرهای اخیر"></section>
+    <section id="messages" class="messages" aria-live="polite"></section>
+    <section id="cityChoices" class="city-choices"></section>
+    <section id="weatherDisplay" class="weather-display"></section>
+
+    <footer>Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
